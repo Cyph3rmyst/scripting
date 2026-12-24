@@ -11,12 +11,6 @@ Scripting for security and system administration using Python. This repository d
 
 * **Workflow Orchestration:** Chaining CLI utilities,  and subprocess executions into cohesive pipelines for repeatable operational workflows.
 
-## Repository Structure
-
-* `/security` — Scripts for reconnaissance, fuzzing, encoding/decoding, and offensive/defensive helper utilities.
-* `/sysadmin` — Automation scripts for system maintenance, resource monitoring, and configuration management.
-* `/parsers` — Log analyzers, regex extractors, and data conversion tools.
-* `/notes` — Concise references on Python standard library modules (`os`, `subprocess`, `argparse`, `re`, `pathlib`) and best practices for CLI tool design.
 
 ## Core Tooling
 
