@@ -1,0 +1,34 @@
+<body>
+<div align="center">
+<br/>
+<p><img src="dvwa/images/login_logo.png"/></p>
+<br/>
+<form action="login.php" method="post">
+<fieldset>
+<label for="user">Username</label>
+<input class="loginInput" name="username" size="20" type="text"/><br/>
+<label for="pass">Password</label>
+<input autocomplete="off" class="loginInput" name="password" size="20" type="password"/><br/>
+<p class="submit">
+<input name="Login" type="submit" value="Login"/>
+</p>
+</fieldset>
+</form>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<!-- <img src="dvwa/images/RandomStorm.png" /> -->
+<p>
+        Damn Vulnerable Web Application (DVWA) is a RandomStorm OpenSource
+        project
+      </p>
+<p>Hint: default username is 'admin' with password 'password'</p>
+</div>
+<!-- end align div -->
+</body>

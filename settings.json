@@ -1,0 +1,85 @@
+{
+  // --- Code Runner ---
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.fileDirectoryAsCwd": true,
+  "code-runner.preserveFocus": false,
+  "code-runner.runInTerminal": true,
+  "code-runner.saveAllFilesBeforeRun": false,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.showExecutionMessage": false,
+  "code-runner.executorMap": {
+    "python": "clear && echo -e \"(venv) \\033[01;36m~/code\\033[00m \\033[01;32m$\\033[00m python $fileName\" && python -u $fileName",
+  },
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+
+  // --- Minimalist UI & Layout ---
+  "workbench.activityBar.location": "top",
+  "workbench.layoutControl.enabled": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.tips.enabled": false,
+  "workbench.colorTheme": "Catppuccin Frappé",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.minimap.enabled": false,
+  "editor.scrollbar.vertical": "thin",
+  "editor.scrollbar.horizontal": "thin",
+  "editor.overviewRulerBorder": false,
+  "editor.renderLineHighlight": "all",
+  "editor.renderWhitespace": "boundary",
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+
+  // --- Typography & Smooth Animations ---
+  "editor.fontFamily": "'JetBrains Mono Nerd Font', 'JetBrains Mono', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 15,
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "terminal.integrated.smoothScrolling": true,
+
+  // --- Developer Experience & Formatting ---
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveTimeout": 1000,
+  "editor.guides.bracketPairs": true,
+  "editor.guides.indentation": true,
+  "editor.linkedEditing": true,
+  "editor.stickyScroll.enabled": true,
+  "editor.wordWrap": "on",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "git.enableSmartCommit": true,
+
+  // --- Terminal Integration ---
+  "terminal.integrated.fontFamily": "JetBrains Mono Nerd Font",
+  "terminal.integrated.gpuAcceleration": "on",
+  "terminal.integrated.scrollback": 2000,
+
+  // --- Python Environment & DX ---
+  "python.defaultInterpreterPath": "${userHome}/.venv/bin/python",
+  "python.terminal.activateEnvironment": false,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit",
+    },
+  },
+
+  // --- Todo Tree Plugin ---
+  "todo-tree.filtering.ignoreGlobs": [
+    "**/.venv/**",
+    "**/.git/**",
+    "**/__pycache__/**",
+  ],
+  "todo-tree.general.tags": ["TODO", "FIXME", "BUG", "HACK", "SECURITY"],
+  "todo-tree.highlights.customHighlight": {
+    "FIXME": { "foreground": "#f38ba8", "type": "text" },
+    "SECURITY": { "foreground": "#fab387", "type": "text" },
+    "TODO": { "foreground": "#f9e2af", "type": "text" },
+  },
+  "todo-tree.tree.showScanMode": "open-files",
+  "extensions.ignoreRecommendations": true,
+  "workbench.statusBar.visible": false,
+}
